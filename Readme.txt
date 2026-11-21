@@ -32,9 +32,9 @@ Key fields include:
 - Failure Reason
 - City
 - Customer Type
-- Device
+- Device 
 
-> **Note:** The dataset is synthetic and was created for learning and portfolio purposes.
+
 ## Tools & Skills Used
 
 ### Excel
@@ -142,10 +142,3 @@ FinTech_Payment_Transaction_Analysis/
 └── README.md
 
 
-### One important correction
-
-Your README currently says **“Percentage of total failures”** under Failure Analysis. If your SQL file actually calculates that percentage, keep it. If it doesn't, remove that bullet.
-
-Also, because your dashboard currently has **four visualizations**, don't claim that the dashboard contains a monthly trend chart unless it is actually there.
-
-Once you upload your **whole project ZIP**, I can check the README against the actual Excel, CSV, SQL and dashboard and give you a final **“ready for GitHub / needs fixing”** verdict.
